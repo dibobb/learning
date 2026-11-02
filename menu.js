@@ -1,6 +1,6 @@
 
  async function menu (bot){
-    const result = await bot.setChatMenuButton({
+     await bot.setChatMenuButton({
 
      menu_button:{
         type: "web_app",
@@ -10,7 +10,7 @@
         }
      }
     })
-}
 
+}
 
 module.exports = menu

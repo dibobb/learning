@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="color">
+        <p class="name"></p>
+    </div>
+    <button id="btn">Press</button>
+
+    <script>
+        const color = document.getElementsByClassName("color")[0];
+        const btn = document.getElementById("btn")
+        
+  
+        btn.addEventListener("mouseenter", ()=> {
+      
+        const colors = ["green", "red", "pink", "yellow"];
+        let random = Math.random() * 100
+
+            const name = document.getElementsByClassName("name")[0];
+           let back =  color.style.background 
+           let Pname = name.textContent 
+         
+           if(random > 99) {
+            Pname = colors[0]
+            back = colors[0]
+           }else if (random > 74){
+            Pname = colors[1]
+            back = colors[1]
+           }else if (random > 48){
+            Pname = colors[2]
+            back = colors[2]
+           }else{
+            back = colors[3]
+            Pname = colors[3]
+
+           }
+         color.style.background = back;
+         name.textContent = Pname;
+         color.style.boxShadow = `0 0 20px ${back}`;
+
+        })
+    </script>
+    <style>
+        .color{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 250px;
+            width: 250px;
+            border: 1px solid black;
+            border-radius: 10px;
+
+        }
+    </style>
+</body>
+</html>

@@ -416,11 +416,11 @@ await bot.sendMediaGroup(chatID, [
                 "./pictures/hello.png",
                 {
                     caption:
-`hello ${firstname} 😉
+`hello <code>${firstname}</code> 😉
 
 mavjud commandlar:
- /start | /freebobux | /time | /stock | /sticker | /photos \n | /my` 
-                }
+ /start | /freebobux | /time | /stock | /sticker | /photos \n | /my` ,
+        parse_mode: "HTML"       }
             );
 
 
