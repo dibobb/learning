@@ -818,7 +818,7 @@ await bot.sendMediaGroup(chatID, [
               await bot.sendMessage(`Hello<code>${username}😊</code>`,{
                 parse_mode:"HTML"
               })
-              break
+              break;
                        
                
                    
